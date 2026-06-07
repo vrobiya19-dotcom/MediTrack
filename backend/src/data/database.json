@@ -1,0 +1,203 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrator",
+      "email": "admin@meditrack.uz",
+      "password": "$2b$10$ta9aq9tZfLBsXZM3mqFKr.IkY5Dt4iGO/xrlTNW/5NEOzUEPvHnwi",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Aliyev",
+      "email": "clinician@meditrack.uz",
+      "password": "$2b$10$R9FUjZGpu64wqCeS3hCZyO5BHKsWltRUkbnfqalKgUBy4myBf3xSK",
+      "role": "clinician",
+      "doctorId": 1
+    },
+    {
+      "id": 3,
+      "name": "Qabulxona",
+      "email": "reception@meditrack.uz",
+      "password": "$2b$10$vm2jYS8gcCXMt2zsgXKEeO8H4bmKVoRidMQ67Nu1FuCwvTzRQayS6",
+      "role": "reception"
+    },
+    {
+      "id": 1780511208259,
+      "name": "Dr. test",
+      "email": "test@gmail.com",
+      "password": "$2b$10$sSAtLAVGS/LS.izcdktDU.gHGVverG0itPPCFIvqgSq41BqaGi9DO",
+      "role": "clinician",
+      "doctorId": 1780511208198
+    },
+    {
+      "id": 1780829315908,
+      "name": "Dr. Solixa",
+      "email": "solixa@gmail.com",
+      "password": "$2b$10$XqnRSGPzUWvPq/cZF0dxk.EuPoKAfIT5FdiMKqvgWdfRf55H8rzia",
+      "role": "clinician",
+      "doctorId": 1780829315802
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr.Ali",
+      "specialty": "Kardiolog",
+      "department": "Kardiologiya",
+      "phone": "+998901234567",
+      "schedule": "Dush-Juma: 09:00-17:00",
+      "email": "clinician@meditrack.uz"
+    },
+    {
+      "id": 1780829315802,
+      "name": "Dr. Solixa",
+      "email": "solixa@gmail.com",
+      "specialty": "Jarroh",
+      "department": "Jarrohlik",
+      "phone": "+998991234567",
+      "schedule": "DUSH-JUMA, 9:00-22:00"
+    }
+  ],
+  "patients": [
+    {
+      "id": 1780511425197,
+      "name": "Omina Rustamova",
+      "age": 44,
+      "gender": "ayol",
+      "phone": "+998998767665",
+      "email": "omina@gmail.com",
+      "doctorId": 1780511208198,
+      "initialDescription": "ssd",
+      "createdAt": "2026-06-03",
+      "createdAtTimestamp": 1780511425197,
+      "creatorName": "Administrator",
+      "creatorRole": "admin",
+      "diseases": [
+        {
+          "diseaseId": 1,
+          "severity": "medium",
+          "status": "active",
+          "notes": "",
+          "date": "2026-06-03",
+          "timestamp": 1780512792152,
+          "creatorName": "Dr.Hadicha",
+          "creatorRole": "clinician"
+        },
+        {
+          "diseaseId": 2,
+          "severity": "medium",
+          "status": "active",
+          "notes": "dd",
+          "date": "2026-06-03",
+          "timestamp": 1780513701720,
+          "creatorName": "Dr.Hadicha",
+          "creatorRole": "clinician"
+        }
+      ],
+      "comments": [
+        {
+          "sender": "Dr.Hadicha",
+          "role": "clinician",
+          "text": "aad",
+          "date": "03/06/2026, 23:52",
+          "timestamp": 1780512762061,
+          "edited": true
+        },
+        {
+          "sender": "Dr.Hadicha",
+          "role": "clinician",
+          "text": "ss",
+          "date": "04/06/2026, 00:08",
+          "timestamp": 1780513706272
+        }
+      ]
+    },
+    {
+      "id": 1780511950009,
+      "name": "Nigina",
+      "age": 2,
+      "gender": "ayol",
+      "phone": "+998997656554",
+      "email": "nigina@gmail.com",
+      "doctorId": 1780511208198,
+      "initialDescription": "Bemorni mening qa'bulimga yuboring.",
+      "createdAt": "2026-06-03",
+      "createdAtTimestamp": 1780511950009,
+      "creatorName": "Dr.Hadicha",
+      "creatorRole": "clinician",
+      "diseases": [
+        {
+          "diseaseId": 1780511446721,
+          "severity": "medium",
+          "status": "active",
+          "notes": "",
+          "date": "2026-06-03",
+          "timestamp": 1780511950010,
+          "creatorName": "Dr.Hadicha",
+          "creatorRole": "clinician"
+        }
+      ],
+      "comments": [],
+      "initialDescriptionEdited": true
+    },
+    {
+      "id": 1780513652355,
+      "name": "MuhammadAli",
+      "age": 2,
+      "gender": "erkak",
+      "phone": "+998998887766",
+      "email": "MuhammadAli@gmail.com",
+      "doctorId": 1,
+      "initialDescription": "bemor Dr.Alining qabuliga kirsin.",
+      "createdAt": "2026-06-03",
+      "createdAtTimestamp": 1780513652355,
+      "creatorName": "Administrator",
+      "creatorRole": "admin",
+      "diseases": [
+        {
+          "diseaseId": 1,
+          "severity": "medium",
+          "status": "active",
+          "notes": "",
+          "date": "2026-06-07",
+          "timestamp": 1780831204738,
+          "creatorName": "Dr. Aliyev",
+          "creatorRole": "clinician"
+        }
+      ],
+      "comments": [],
+      "initialDescriptionEdited": true
+    }
+  ],
+  "diseases": [
+    {
+      "id": 1,
+      "name": "Yurak ishemiyasi",
+      "category": "Kardiologiya",
+      "icdCode": "I20",
+      "description": "Yurak qon tomirlarining torayishi natijasida kelib chiqadigan kasallik"
+    },
+    {
+      "id": 2,
+      "name": "Migren",
+      "category": "Nevrologiya",
+      "icdCode": "G43",
+      "description": "Kuchli bosh og'rig'i bilan kechadigan nevrologik kasallik"
+    },
+    {
+      "id": 1780511446721,
+      "name": "Qandli diabet",
+      "category": "Endokrinologiya",
+      "icdCode": "E11",
+      "description": "Qonda glyukoza miqdorining yuqori bo'lishi bilan tavsiflanadigan kasallik."
+    },
+    {
+      "id": 1780513665766,
+      "name": "Appendistit",
+      "category": "Jarroxlik",
+      "icdCode": "K35",
+      "description": "Appenddiksning yallig'lanishi, jarroxlik talab qiladi."
+    }
+  ]
+}
